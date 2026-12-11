@@ -175,3 +175,7 @@ triplelift.com, 8614, RESELLER, 6c33edb13117fd86
 pubmatic.com, 165874, RESELLER, 5d62403b186f2ace
 lijit.com, 606973, RESELLER, fafdf38b16bf6b2b
 pubmatic.com, 158154, RESELLER, 5d62403b186f2ace
+undertone.com, 4325, RESELLER
+start.io, 131192070, RESELLER
+monetrix.ai, 10761, RESELLER
+playdigo.com, 1965, RESELLER
